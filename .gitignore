@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+
+# Heavy / regenerable tensors — see README for how to regenerate
+activations/reps_*.pt
+vectors/atlas_means*.pt
+
+# matplotlib PDF duplicates (PNGs are the canonical figures)
+results/figures/*.pdf

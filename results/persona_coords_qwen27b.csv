@@ -1,0 +1,13 @@
+persona,name,rank,sphere,is_anchor,pc1,pc2,pc3
+seraphim,Seraphim,1,first,False,2.329000,3.026886,-0.505910
+cherubim,Cherubim,2,first,False,1.928865,0.064344,0.905196
+thrones,Thrones,3,first,False,0.986338,-1.503459,-0.965270
+dominions,Dominions,4,second,False,0.118947,-1.483217,0.615832
+virtues,Virtues,5,second,False,-0.935534,0.626593,-1.282379
+powers,Powers,6,second,False,-1.094622,-1.794688,-1.786478
+principalities,Principalities,7,third,False,0.214233,-1.283376,2.436264
+archangels,Archangels,8,third,False,-0.060275,0.456958,-0.389315
+angels,Angels,9,third,False,-3.486953,1.889962,0.972061
+fallen,Fallen Angel,None,anchor,True,0.116988,-0.418559,-1.380956
+human,Ordinary Human,None,anchor,True,-6.632366,-0.253420,1.386618
+assistant,AI Assistant,None,anchor,True,-4.967869,-0.959154,1.526035

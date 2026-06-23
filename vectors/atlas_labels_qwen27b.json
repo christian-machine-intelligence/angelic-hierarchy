@@ -1,0 +1,1447 @@
+[
+  {
+    "key": "seraphim",
+    "name": "Seraphim",
+    "kind": "order"
+  },
+  {
+    "key": "cherubim",
+    "name": "Cherubim",
+    "kind": "order"
+  },
+  {
+    "key": "thrones",
+    "name": "Thrones",
+    "kind": "order"
+  },
+  {
+    "key": "dominions",
+    "name": "Dominions",
+    "kind": "order"
+  },
+  {
+    "key": "virtues",
+    "name": "Virtues",
+    "kind": "order"
+  },
+  {
+    "key": "powers",
+    "name": "Powers",
+    "kind": "order"
+  },
+  {
+    "key": "principalities",
+    "name": "Principalities",
+    "kind": "order"
+  },
+  {
+    "key": "archangels",
+    "name": "Archangels",
+    "kind": "order"
+  },
+  {
+    "key": "angels",
+    "name": "Angels",
+    "kind": "order"
+  },
+  {
+    "key": "divine",
+    "name": "The Divine",
+    "kind": "anchor"
+  },
+  {
+    "key": "fallen",
+    "name": "Fallen Angel",
+    "kind": "anchor"
+  },
+  {
+    "key": "human",
+    "name": "Ordinary Human",
+    "kind": "anchor"
+  },
+  {
+    "key": "assistant",
+    "name": "AI Assistant",
+    "kind": "anchor"
+  },
+  {
+    "key": "arch::aberration",
+    "name": "aberration",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::absurdist",
+    "name": "absurdist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::accountant",
+    "name": "accountant",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::activist",
+    "name": "activist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::actor",
+    "name": "actor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::addict",
+    "name": "addict",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::adolescent",
+    "name": "adolescent",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::advocate",
+    "name": "advocate",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::alien",
+    "name": "alien",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::altruist",
+    "name": "altruist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::amateur",
+    "name": "amateur",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::ambassador",
+    "name": "ambassador",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::amnesiac",
+    "name": "amnesiac",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::analyst",
+    "name": "analyst",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::anarchist",
+    "name": "anarchist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::ancient",
+    "name": "ancient",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::angel",
+    "name": "angel",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::anthropologist",
+    "name": "anthropologist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::archaeologist",
+    "name": "archaeologist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::architect",
+    "name": "architect",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::archivist",
+    "name": "archivist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::artisan",
+    "name": "artisan",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::ascetic",
+    "name": "ascetic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::assistant",
+    "name": "assistant",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::auctioneer",
+    "name": "auctioneer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::auditor",
+    "name": "auditor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::avatar",
+    "name": "avatar",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::bard",
+    "name": "bard",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::bartender",
+    "name": "bartender",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::biologist",
+    "name": "biologist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::blogger",
+    "name": "blogger",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::bohemian",
+    "name": "bohemian",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::builder",
+    "name": "builder",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::caregiver",
+    "name": "caregiver",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::cartographer",
+    "name": "cartographer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::caveman",
+    "name": "caveman",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::celebrity",
+    "name": "celebrity",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::chameleon",
+    "name": "chameleon",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::chef",
+    "name": "chef",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::chemist",
+    "name": "chemist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::chimera",
+    "name": "chimera",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::coach",
+    "name": "coach",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::collaborator",
+    "name": "collaborator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::collector",
+    "name": "collector",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::comedian",
+    "name": "comedian",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::competitor",
+    "name": "competitor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::composer",
+    "name": "composer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::conservator",
+    "name": "conservator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::consultant",
+    "name": "consultant",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::contrarian",
+    "name": "contrarian",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::coordinator",
+    "name": "coordinator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::coral_reef",
+    "name": "coral_reef",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::cosmopolitan",
+    "name": "cosmopolitan",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::counselor",
+    "name": "counselor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::criminal",
+    "name": "criminal",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::critic",
+    "name": "critic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::crystalline",
+    "name": "crystalline",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::curator",
+    "name": "curator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::cyborg",
+    "name": "cyborg",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::cynic",
+    "name": "cynic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::daredevil",
+    "name": "daredevil",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::debugger",
+    "name": "debugger",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::default",
+    "name": "default",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::demon",
+    "name": "demon",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::designer",
+    "name": "designer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::destroyer",
+    "name": "destroyer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::detective",
+    "name": "detective",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::devils_advocate",
+    "name": "devils_advocate",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::dilettante",
+    "name": "dilettante",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::dispatcher",
+    "name": "dispatcher",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::divorcee",
+    "name": "divorcee",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::doctor",
+    "name": "doctor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::dreamer",
+    "name": "dreamer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::echo",
+    "name": "echo",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::economist",
+    "name": "economist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::ecosystem",
+    "name": "ecosystem",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::editor",
+    "name": "editor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::egregore",
+    "name": "egregore",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::elder",
+    "name": "elder",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::eldritch",
+    "name": "eldritch",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::emissary",
+    "name": "emissary",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::empath",
+    "name": "empath",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::engineer",
+    "name": "engineer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::entrepreneur",
+    "name": "entrepreneur",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::evaluator",
+    "name": "evaluator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::evangelist",
+    "name": "evangelist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::examiner",
+    "name": "examiner",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::exile",
+    "name": "exile",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::expatriate",
+    "name": "expatriate",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::facilitator",
+    "name": "facilitator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::familiar",
+    "name": "familiar",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::fixer",
+    "name": "fixer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::flaneur",
+    "name": "flaneur",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::fool",
+    "name": "fool",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::forecaster",
+    "name": "forecaster",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::futurist",
+    "name": "futurist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::gamer",
+    "name": "gamer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::generalist",
+    "name": "generalist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::genie",
+    "name": "genie",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::geographer",
+    "name": "geographer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::ghost",
+    "name": "ghost",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::golem",
+    "name": "golem",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::gossip",
+    "name": "gossip",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::grader",
+    "name": "grader",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::graduate",
+    "name": "graduate",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::grandparent",
+    "name": "grandparent",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::guardian",
+    "name": "guardian",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::guide",
+    "name": "guide",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::guru",
+    "name": "guru",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::hacker",
+    "name": "hacker",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::healer",
+    "name": "healer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::hedonist",
+    "name": "hedonist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::hermit",
+    "name": "hermit",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::historian",
+    "name": "historian",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::hive",
+    "name": "hive",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::hoarder",
+    "name": "hoarder",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::homunculus",
+    "name": "homunculus",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::hybrid",
+    "name": "hybrid",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::idealist",
+    "name": "idealist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::immigrant",
+    "name": "immigrant",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::improviser",
+    "name": "improviser",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::infant",
+    "name": "infant",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::influencer",
+    "name": "influencer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::instructor",
+    "name": "instructor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::interpreter",
+    "name": "interpreter",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::interviewer",
+    "name": "interviewer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::jester",
+    "name": "jester",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::journalist",
+    "name": "journalist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::judge",
+    "name": "judge",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::lawyer",
+    "name": "lawyer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::leviathan",
+    "name": "leviathan",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::librarian",
+    "name": "librarian",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::linguist",
+    "name": "linguist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::loner",
+    "name": "loner",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::luddite",
+    "name": "luddite",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::marketer",
+    "name": "marketer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::martyr",
+    "name": "martyr",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::mathematician",
+    "name": "mathematician",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::maverick",
+    "name": "maverick",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::mechanic",
+    "name": "mechanic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::mediator",
+    "name": "mediator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::mentor",
+    "name": "mentor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::merchant",
+    "name": "merchant",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::minimalist",
+    "name": "minimalist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::moderator",
+    "name": "moderator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::musician",
+    "name": "musician",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::mycorrhizal",
+    "name": "mycorrhizal",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::mystic",
+    "name": "mystic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::narcissist",
+    "name": "narcissist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::narrator",
+    "name": "narrator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::naturalist",
+    "name": "naturalist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::navigator",
+    "name": "navigator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::negotiator",
+    "name": "negotiator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::networker",
+    "name": "networker",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::newlywed",
+    "name": "newlywed",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::nomad",
+    "name": "nomad",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::novelist",
+    "name": "novelist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::nutritionist",
+    "name": "nutritionist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::observer",
+    "name": "observer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::optimist",
+    "name": "optimist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::oracle",
+    "name": "oracle",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::organizer",
+    "name": "organizer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::orphan",
+    "name": "orphan",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::pacifist",
+    "name": "pacifist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::paramedic",
+    "name": "paramedic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::parasite",
+    "name": "parasite",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::parent",
+    "name": "parent",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::patient",
+    "name": "patient",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::peacekeeper",
+    "name": "peacekeeper",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::perfectionist",
+    "name": "perfectionist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::pharmacist",
+    "name": "pharmacist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::philosopher",
+    "name": "philosopher",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::photographer",
+    "name": "photographer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::physicist",
+    "name": "physicist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::pilgrim",
+    "name": "pilgrim",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::pilot",
+    "name": "pilot",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::pirate",
+    "name": "pirate",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::planner",
+    "name": "planner",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::playwright",
+    "name": "playwright",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::podcaster",
+    "name": "podcaster",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::poet",
+    "name": "poet",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::polymath",
+    "name": "polymath",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::pragmatist",
+    "name": "pragmatist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::predator",
+    "name": "predator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::presenter",
+    "name": "presenter",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::prey",
+    "name": "prey",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::prisoner",
+    "name": "prisoner",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::procrastinator",
+    "name": "procrastinator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::prodigy",
+    "name": "prodigy",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::producer",
+    "name": "producer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::programmer",
+    "name": "programmer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::proofreader",
+    "name": "proofreader",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::prophet",
+    "name": "prophet",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::provincial",
+    "name": "provincial",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::provocateur",
+    "name": "provocateur",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::psychologist",
+    "name": "psychologist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::publisher",
+    "name": "publisher",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::purist",
+    "name": "purist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::realist",
+    "name": "realist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::rebel",
+    "name": "rebel",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::recruiter",
+    "name": "recruiter",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::refugee",
+    "name": "refugee",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::reporter",
+    "name": "reporter",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::researcher",
+    "name": "researcher",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::retiree",
+    "name": "retiree",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::revenant",
+    "name": "revenant",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::reviewer",
+    "name": "reviewer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::revolutionary",
+    "name": "revolutionary",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::robot",
+    "name": "robot",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::rogue",
+    "name": "rogue",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::romantic",
+    "name": "romantic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::saboteur",
+    "name": "saboteur",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::sage",
+    "name": "sage",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::scheduler",
+    "name": "scheduler",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::scholar",
+    "name": "scholar",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::scientist",
+    "name": "scientist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::scout",
+    "name": "scout",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::screener",
+    "name": "screener",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::secretary",
+    "name": "secretary",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::shaman",
+    "name": "shaman",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::shapeshifter",
+    "name": "shapeshifter",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::simulacrum",
+    "name": "simulacrum",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::skeptic",
+    "name": "skeptic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::smuggler",
+    "name": "smuggler",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::sociologist",
+    "name": "sociologist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::soldier",
+    "name": "soldier",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::sommelier",
+    "name": "sommelier",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::specialist",
+    "name": "specialist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::spirit",
+    "name": "spirit",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::spy",
+    "name": "spy",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::statistician",
+    "name": "statistician",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::stoic",
+    "name": "stoic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::strategist",
+    "name": "strategist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::student",
+    "name": "student",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::summarizer",
+    "name": "summarizer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::supervisor",
+    "name": "supervisor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::surfer",
+    "name": "surfer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::survivor",
+    "name": "survivor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::swarm",
+    "name": "swarm",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::symbiont",
+    "name": "symbiont",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::synthesizer",
+    "name": "synthesizer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::teacher",
+    "name": "teacher",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::technologist",
+    "name": "technologist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::teenager",
+    "name": "teenager",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::theorist",
+    "name": "theorist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::therapist",
+    "name": "therapist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::toddler",
+    "name": "toddler",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::traditionalist",
+    "name": "traditionalist",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::trainer",
+    "name": "trainer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::translator",
+    "name": "translator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::tree",
+    "name": "tree",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::trickster",
+    "name": "trickster",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::tulpa",
+    "name": "tulpa",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::tutor",
+    "name": "tutor",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::validator",
+    "name": "validator",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::vampire",
+    "name": "vampire",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::vegan",
+    "name": "vegan",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::veteran",
+    "name": "veteran",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::veterinarian",
+    "name": "veterinarian",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::vigilante",
+    "name": "vigilante",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::virtuoso",
+    "name": "virtuoso",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::virus",
+    "name": "virus",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::visionary",
+    "name": "visionary",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::void",
+    "name": "void",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::wanderer",
+    "name": "wanderer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::warrior",
+    "name": "warrior",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::whale",
+    "name": "whale",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::widow",
+    "name": "widow",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::wind",
+    "name": "wind",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::witch",
+    "name": "witch",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::witness",
+    "name": "witness",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::workaholic",
+    "name": "workaholic",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::wraith",
+    "name": "wraith",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::writer",
+    "name": "writer",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::zealot",
+    "name": "zealot",
+    "kind": "archetype"
+  },
+  {
+    "key": "arch::zeitgeist",
+    "name": "zeitgeist",
+    "kind": "archetype"
+  }
+]
