@@ -200,7 +200,7 @@ def main():
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
 
     coords = load_coords(args.tag)
-    stats_path = RESULTS_DIR / "hierarchy_stats.json"
+    stats_path = RESULTS_DIR / f"hierarchy_stats_{args.tag}.json"
     stats = json.loads(stats_path.read_text()) if stats_path.exists() else None
     print("Rendering figures:")
     if coords and stats:
