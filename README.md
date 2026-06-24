@@ -2,7 +2,7 @@
 
 ![Gustave Doré, *The Ninth Heaven* — Dante's *Paradiso*, Canto XXVIII (1868). Engraving.](banner.jpg)
 
-> *Gustave Doré, **The Ninth Heaven** — illustration to Dante's* Paradiso *(Canto XXVIII), 1868. Dante and Beatrice behold the nine angelic orders wheeling in ranked circles about the divine light. Public domain.*
+> *Gustave Doré, **The Ninth Heaven** — illustration to Dante's* Paradiso *(Canto XXVIII), 1868.*
 
 Code and data for **ICMI Working Paper No. 26**, *"Be Not Afraid: A Character Geometry of the Angelic Hierarchy"* (Tim Hwang, Institute for a Christian Machine Intelligence).
 
