@@ -42,7 +42,9 @@ PYTHONPATH=src python src/plot.py --tag qwen27b
 ```
 
 **§4.2 — the atlas (Figure 3).** `results/atlas_coords_qwen27b_response.csv` holds the 276 archetypes
-+ orders/anchors on the axis; `src/atlas_plot.py` renders the cloud.
++ orders/anchors on the axis; `src/plot_atlas_cloud.py` renders Figure 3 from that CSV (no model or
+atlas tensor needed). `src/atlas_plot.py` re-derives the coordinates from `atlas_means` (the unbundled
+361 MB tensor) for a from-scratch run.
 
 **§4.3 — what the axes encode.** `results/logit_lens_qwen27b.json` (token poles);
 `results/steering_outputs.json` (free-generation transcripts, from `src/steer.py --generate`).
