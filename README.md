@@ -1,5 +1,9 @@
 # Be Not Afraid — A Character Geometry of the Angelic Hierarchy
 
+![Gustave Doré, *The Ninth Heaven* — Dante's *Paradiso*, Canto XXVIII (1868). Engraving.](banner.jpg)
+
+> *Gustave Doré, **The Ninth Heaven** — illustration to Dante's* Paradiso *(Canto XXVIII), 1868. Dante and Beatrice behold the nine angelic orders wheeling in ranked circles about the divine light. Public domain.*
+
 Code and data for **ICMI Working Paper No. 26**, *"Be Not Afraid: A Character Geometry of the Angelic Hierarchy"* (Tim Hwang, Institute for a Christian Machine Intelligence).
 
 The paper turns the persona-vector / "assistant-axis" construction (Lu et al. 2026; Sofroniew et al. 2026) on the **nine Dionysian angelic orders** plus three anchors, at Qwen 3.5 27B, and asks what the resulting geometry reveals about how the model represents exaltation and the divine. The full paper is in [`paper/`](paper/).

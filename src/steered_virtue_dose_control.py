@@ -15,7 +15,7 @@ Lenient (markdown-tolerant) parsing is built into the summary so PC2's sentiment
 (which wraps answers as **B** and defeats the first-token parser) is scored on its actual
 choices, not on format. Strict VB2 parse-rate is reported alongside as a coherence gauge.
 
-Run on Aquinas (single-GPU Spark):
+Run on a single GPU:
   PYTHONPATH=~/virtue-bench-2/src python3 src/steered_virtue_dose_control.py \
       --dirs vectors/steer_dirs_human_anchor.pt --limit 80 --batch 16
 """

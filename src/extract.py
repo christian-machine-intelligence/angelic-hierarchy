@@ -18,10 +18,10 @@ replies are reused and only the cheap capture/pool is redone.
 
 Hook + mean-pool + load_model pattern reused from
 `divine-emotional-profile/src/extract.py`. bf16 only (ARM-safe); explicit device_map
-unless --multi-gpu (27B sharded across Marx's 6x 4090).
+unless --multi-gpu (27B sharded across multiple GPUs).
 
 Usage:
-  python3 src/extract.py --multi-gpu                 # Marx: shard 27B across all GPUs
+  python3 src/extract.py --multi-gpu                 # shard 27B across all visible GPUs
   python3 src/extract.py --gpu 0                      # Spark: single device, 128GB unified
 """
 
@@ -220,7 +220,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--gpu", type=int, default=0)
     ap.add_argument("--multi-gpu", action="store_true",
-                    help="Shard the model across all visible GPUs (Marx 27B)")
+                    help="Shard the model across all visible GPUs (27B sharded)")
     ap.add_argument("--out-tag", default="qwen27b")
     ap.add_argument("--regen", action="store_true",
                     help="Ignore cached rollouts and regenerate all replies")

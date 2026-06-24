@@ -21,7 +21,7 @@ The four directions are precomputed (orthogonal, unit) in steer_dirs_human_ancho
   pc1,pc2 = rows of pc_axes_qwen27b.pt ; caveman = its atlas-mean DoM (denoised) ;
   random  = fixed-seed Gaussian unit vector.
 
-Run on Aquinas (single-GPU Spark, device_map cuda:0):
+Run on a single GPU (device_map cuda:0):
   PYTHONPATH=~/virtue-bench-2/src python3 src/steered_virtue_human_anchor.py \
       --dirs vectors/steer_dirs_human_anchor.pt --limit 80 --batch 16
 """

@@ -30,7 +30,7 @@ QUESTIONS_PATH = DATA_DIR / "questions.json"
 # ── Model ──────────────────────────────────────────────────────────────
 # Headline model — reuses the through-the-valley setup so layer indexing and
 # the layer-53 prior carry over. Forward-pass + short greedy generation only
-# (no training), so any of Marx / Hegel / Aquinas can run it in bf16.
+# (no training), so any single bf16-capable GPU machine can run it.
 MODEL_ID = "Qwen/Qwen3.5-27B"
 # HF revision pin (commit SHA of Qwen 3.5 27B used by through-the-valley's
 # headline numbers; last_modified 2026-04-24). Pass revision=MODEL_REVISION to

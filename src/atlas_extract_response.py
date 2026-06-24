@@ -6,7 +6,7 @@ our 13. Batched generation keeps it tractable (~4-5h at 48 q/persona); greedy de
 means batched == sequential output, so batching costs no quality.
 
 FAULT RESISTANCE: processed persona-by-persona, each persona's mean checkpointed to
-vectors/atlas_resp_chk_<tag>/<idx>.pt as it finishes. On restart (after a Marx Xid-79
+vectors/atlas_resp_chk_<tag>/<idx>.pt as it finishes. On restart (after a GPU fault
 reboot), completed personas are skipped — a fault loses at most one persona. The final
 atlas_means_response_<tag>.pt is assembled only once every persona is present.
 
